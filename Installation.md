@@ -1,11 +1,3 @@
-O'So MCP Server lets AI assistants such as Claude, ChatGPT or Le Chat connect to your PrestaShop shop, with each employee approving what they may do.
-
-## Requirements
-
-- PrestaShop 8.0 or later (tested up to 9.x)
-- A back-office account with access to the Modules menu
-- The module archive `OSo-MCP-Server-1.x.x.zip`, downloaded from the [latest release on GitHub](https://github.com/novalo-dev/Prestashop-MCP-Server/releases/latest) (under **Assets**)
-
 ## Install the module
 
 ### Step 1 - Module Manager
