@@ -20,7 +20,7 @@ Under **Your assistants**, click **Add an assistant**.
 
 ### Step 4 - Assistant
 
-Pick the AI you want: Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google), Mistral, DeepSeek, Grok (xAI) or Cohere.
+Pick the AI you want: [Claude (Anthropic)](https://console.anthropic.com/settings/keys), [ChatGPT (OpenAI)](https://platform.openai.com/api-keys), [Gemini (Google)](https://aistudio.google.com/apikey), [Mistral](https://console.mistral.ai/api-keys), [DeepSeek](https://platform.deepseek.com/api_keys), [Grok (xAI)](https://console.x.ai) or [Cohere](https://dashboard.cohere.com/api-keys). Each link opens the page where that provider gives out keys.
 
 ### Step 5 - API key
 
