@@ -9,3 +9,4 @@
 
 - [[Configuration]]
 - [[Connect an assistant]]
+- [[Built-in assistant]]
