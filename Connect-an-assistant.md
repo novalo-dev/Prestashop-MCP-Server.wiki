@@ -24,6 +24,15 @@ Each link opens the assistant's own documentation, on the page that explains whe
 | n8n self-hosted | Automation | [MCP Client node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.mcpclient/) |
 | Make | Automation | [MCP Client](https://apps.make.com/c5ZhYquO55e90hoCJ0rzt) |
 
-**n8n self-hosted:** add your shop's domain to the allowed hosts in the n8n settings. Nothing to do when n8n runs on `localhost`.
+## n8n self-hosted
+
+If you restricted the return addresses, add your n8n's host name to the list, or the connection is refused:
+
+1. In **Shop Parameters > MCP server > Access and security**, type your n8n's host name (for example `n8n.your-domain.com`) in **Only allow these return addresses** and press **Enter**.
+2. Click **Save**.
+
+When the list is empty, every address is accepted and there is nothing to do.
+
+<img width="1349" height="598" alt="n8n-allowed-hosts" src="https://github.com/user-attachments/assets/246d1c9d-e100-4644-81c2-ac66649391b6" />
 
 ---
