@@ -85,7 +85,7 @@ Added to every conversation, for example how to address customers, delivery time
 
 ### Step 15 - Memory
 
-Lets the assistant recall past conversations, each one kept to the employee who had it. Billed by the provider that stores them. Off by default.
+Lets the assistant recall past conversations, each one kept to the employee who had it. It indexes them with a provider - a chat provider you already set up, or Voyage - which bills for it. Off by default.
 
 ### Step 16 - Save
 
