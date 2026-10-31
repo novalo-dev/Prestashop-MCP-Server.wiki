@@ -3,7 +3,7 @@ O'So MCP Server connects your PrestaShop shop to AI assistants such as Claude, C
 ## What it is for
 
 - **Ask about your shop.** Orders, customers, products, stock: the assistant looks them up and answers, no need to dig through the back office.
-- **Let it do the work.** Update a product, change an order status, fix a catalogue: you ask, the assistant does it, and nothing is changed without the employee's approval.
+- - **Let it do the work.** Update a product, change an order status, fix a catalogue: you ask, the assistant does it, within the rights the employee approved when connecting it.
 - **Keep control.** Each employee connects their own assistant and it gets exactly their back-office permissions, never more. Access can be revoked at any time.
 - **Assistant in the back office.** A chat button on every back-office page, with the AI of your choice and your own API key.
 - **Multistore ready.** Each shop has its own address and settings.
