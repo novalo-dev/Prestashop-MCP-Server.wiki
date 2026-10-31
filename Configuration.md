@@ -6,7 +6,7 @@ Make sure **Enable the MCP server** is set to **Yes**. Turning it off closes the
 
 ### Step 2 - Copy the address
 
-Under **Address to give to your assistant**, click **Copy**. This is your shop's MCP address, the one an assistant connects to.
+Under **Address to give to your assistant**, click **Copy**. This is your shop's MCP address, the one an assistant connects to. Where to paste it in each assistant: see [[Connect an assistant]].
 
 <img width="800" alt="configure-1" src="https://github.com/user-attachments/assets/b4f8f03e-00d1-46f0-9b7f-1c1bf175f110" />
 
