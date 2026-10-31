@@ -1,0 +1,1 @@
+[Latest release](https://github.com/novalo-dev/Prestashop-MCP-Server/releases/latest) · [Report an issue](https://github.com/novalo-dev/Prestashop-MCP-Server/issues) · [Contributing](https://github.com/novalo-dev/Prestashop-MCP-Server/blob/develop/CONTRIBUTING.md) · O'So MCP Server by [Novalo](https://novalo.fr) · AFL-3.0
