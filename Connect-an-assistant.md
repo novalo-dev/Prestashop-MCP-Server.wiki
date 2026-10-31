@@ -33,6 +33,6 @@ If you restricted the return addresses, add your n8n's host name to the list, or
 
 When the list is empty, every address is accepted and there is nothing to do.
 
-<img width="1349" height="598" alt="n8n-allowed-hosts" src="https://github.com/user-attachments/assets/246d1c9d-e100-4644-81c2-ac66649391b6" />
+<img width="800" alt="n8n-allowed-hosts" src="https://github.com/user-attachments/assets/246d1c9d-e100-4644-81c2-ac66649391b6" />
 
 ---
