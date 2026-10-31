@@ -8,7 +8,7 @@ O'So MCP Server lets AI assistants such as Claude, ChatGPT or Le Chat connect to
 
 ## Install the module
 
-### Step 1 - Open the Module Manager
+### Step 1 - Module Manager
 
 In the back-office sidebar, go to **Modules > Module Manager**.
 
