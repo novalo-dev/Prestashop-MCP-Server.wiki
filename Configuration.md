@@ -26,6 +26,6 @@ Each line shows a check:
 
 In this example, the shop is in maintenance: that is only a warning, assistants still connect.
 
-<img width="1351" height="600" alt="configure-3" src="https://github.com/user-attachments/assets/bf72b735-5012-4ac8-96a3-c73c1bfd62c3" />
+<img width="800" alt="configure-3" src="https://github.com/user-attachments/assets/bf72b735-5012-4ac8-96a3-c73c1bfd62c3" />
 
 ---
