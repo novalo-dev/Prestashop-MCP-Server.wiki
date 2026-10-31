@@ -19,3 +19,4 @@ O'So MCP Server connects your PrestaShop shop to AI assistants such as Claude, C
 ## Pages
 
 - [[Installation]] - upload the module and open its settings
+- [[Configuration]] - enable the server, copy the address, run the diagnostic
