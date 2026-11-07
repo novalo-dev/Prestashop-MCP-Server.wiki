@@ -1,31 +1,23 @@
-The settings open on **Shop Parameters > MCP server**, on the **Configuration** tab.
+<img width="800" alt="Shop Parameters > MCP server > Configuration" src="images/02-config.png" />
 
-### Step 1 - Enable the MCP server
+### Step 1 - Enable the server
 
-Make sure **Enable the MCP server** is set to **Yes**. Turning it off closes the server at once, and every assistant already connected loses access.
+**Shop Parameters > MCP server > Configuration > Enable the MCP server** ①: **Yes**.
+
+Turning it off cuts every connected assistant at once.
 
 ### Step 2 - Copy the address
 
-Under **Address to give to your assistant**, click **Copy**. This is your shop's MCP address, the one an assistant connects to. Where to paste it in each assistant: see [[Connect an assistant]].
-
-<img width="800" alt="configure-1" src="https://github.com/user-attachments/assets/b4f8f03e-00d1-46f0-9b7f-1c1bf175f110" />
+**Shop Parameters > MCP server > Configuration > Address to give to your assistant > Copy** ②.
 
 ### Step 3 - Run the diagnostic
 
-Before connecting an assistant, click **Run the diagnostic**. It checks your shop the way an assistant would, calling its addresses from the outside.
+**Shop Parameters > MCP server > Configuration > Run the diagnostic** ③.
 
-<img width="800" alt="configure-2" src="https://github.com/user-attachments/assets/68719d8e-acbb-421b-ab05-821b1a626869" />
+- tick: OK
+- warning: assistants still work, read the message
+- cross: no assistant can connect, the message says how to fix it
 
-### Step 4 - Read the result
+<img width="800" alt="The Sign-in page line while the consent page is off" src="images/03-diag-off.png" />
 
-Each line shows a check:
-
-- ✔ the check passed
-- ⚠ a warning: assistants still work, but read the message
-- ✖ a problem: no assistant can connect until it is fixed, and the message says how
-
-In this example, the shop is in maintenance: that is only a warning, assistants still connect.
-
-<img width="800" alt="configure-3" src="https://github.com/user-attachments/assets/bf72b735-5012-4ac8-96a3-c73c1bfd62c3" />
-
----
+The **Sign-in page** line ① shows a warning while the consent page is off. That is the default. **Go to the setting** ② opens it.

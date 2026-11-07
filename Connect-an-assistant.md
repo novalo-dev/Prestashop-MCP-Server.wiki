@@ -1,15 +1,9 @@
-Any assistant that connects to a remote MCP server over HTTP with OAuth works with O'So MCP Server. You give it your shop's MCP address, it asks you to sign in to your back office, and an employee approves the connection.
-
-Your shop's MCP address is on the module's configuration page: see [[Configuration]], step 2.
-
 > [!NOTE]
-> First: **Shop Parameters > MCP server > Access and security > Consent page > Yes > Save**. While it is off, the assistant gets a "page not found". Turn it off again once connected: the assistant keeps working.
+> First: **Shop Parameters > MCP server > Access and security > Consent page > Yes > Save**. While it is off, the assistant gets a "page not found".
 
-<img width="800" alt="Access and security" src="images/04-access.png" />
+### Step 1 - Add the address to your assistant
 
-## Compatible assistants
-
-Each link opens the assistant's own documentation, on the page that explains where to paste the address.
+Paste the address from **Configuration > Address to give to your assistant**. Where to paste it, in each assistant's own documentation:
 
 | Assistant | Type | Documentation |
 |---|---|---|
@@ -29,49 +23,35 @@ Each link opens the assistant's own documentation, on the page that explains whe
 | n8n self-hosted | Automation | [MCP Client node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.mcpclient/) |
 | Make | Automation | [MCP Client](https://apps.make.com/c5ZhYquO55e90hoCJ0rzt) |
 
-## Sign in, type the code, allow
+### Step 2 - Sign in
 
-### Step 1 - Sign in
+<img width="800" alt="The sign-in page" src="images/08-signin.png" />
 
 Check **Answers will be sent to** first: it must be your assistant (`claude.ai`, `chatgpt.com`...).
 
 E-mail ①, password ②, **I'm not a robot** ③, **Sign in** ④.
 
-<img width="800" alt="Sign in" src="images/08-signin.png" />
+> [!TIP]
+> 5 failures from one address, or 10 on one account: blocked 15 minutes.
 
-5 failures from one address, or 10 on one account: blocked 15 minutes.
+### Step 3 - Type the code
 
-### Step 2 - Type the code
+<img width="560" alt="The e-mail" src="images/10-mail-code.png" />
 
-A 6-digit code is e-mailed to the account you signed in with.
+<img width="800" alt="The code page" src="images/09-code.png" />
 
-<img width="500" alt="The e-mail" src="images/10-mail-code.png" />
+Code from the e-mail ①, **Verify** ②. No e-mail: check the spam, then **Send a new code** ③ (after 30 s, then 45 s, 3 codes max).
 
-Code ①, **Verify** ②. No e-mail: check the spam, then **Send a new code** ③ (after 30 s, then 45 s, 3 codes max).
+### Step 4 - Allow
 
-<img width="800" alt="The code" src="images/09-code.png" />
-
-### Step 3 - Allow
+<img width="800" alt="The consent page" src="images/11-consent.png" />
 
 Check the address ①, read the permissions ②, **Allow the connection** ③.
 
-<img width="800" alt="Consent" src="images/11-consent.png" />
+An e-mail confirms the connection:
 
-An e-mail confirms the connection, to you, the shop's address and the super administrators.
+<img width="560" alt="The e-mail sent for each connection" src="images/12-mail-new.png" />
 
-<img width="500" alt="Connection e-mail" src="images/12-mail-new.png" />
+### Step 5 - Close the page again
 
-### Step 4 - Close the page again
-
-**Shop Parameters > MCP server > Access and security > Consent page > No > Save**.
-
-## n8n self-hosted
-
-Add your n8n's host name to the allowed return addresses, or the connection is refused:
-
-1. **Shop Parameters > MCP server > Access and security > Only allow these return addresses**: type your n8n's host name (for example `n8n.your-domain.com`) and press **Enter**.
-2. **Save**.
-
-<img width="800" alt="n8n-allowed-hosts" src="https://github.com/user-attachments/assets/246d1c9d-e100-4644-81c2-ac66649391b6" />
-
----
+**Shop Parameters > MCP server > Access and security > Consent page > No > Save**. The assistant keeps working.

@@ -1,25 +1,11 @@
-## Install the module
+<img width="800" alt="Uploading the module" src="images/01-upload.png" />
 
-### Step 1 - Module Manager
+### Step 1 - Upload the module
 
-In the back-office sidebar, go to **Modules > Module Manager**.
+**Modules > Module Manager > Upload a module** ①, then drop `OSo-MCP-Server-1.3.0.zip` ②.
 
-### Step 2 - Upload a module
+### Step 2 - Open the settings
 
-At the top right of the page, click **Upload a module**.
+**Configure**. The settings are in **Shop Parameters > MCP server**.
 
-<img width="800" alt="install-1" src="https://github.com/user-attachments/assets/a067e254-f4b8-4ec8-a79a-83a6abc3a367" />
-
-### Step 3 - Drop the archive
-
-Drag `OSo-MCP-Server-1.x.x.zip` onto the upload area, or click **select file** and pick it from your computer. Do not unzip it first.
-
-<img width="800" alt="install-2" src="https://github.com/user-attachments/assets/7e66734c-02f8-4f68-9e27-35f6694fe8eb" />
-
-### Step 4 - Open the settings
-
-PrestaShop installs the module and shows **Module installed!**. Click **Configure** to open its settings right away.
-
-<img width="800" alt="install-3" src="https://github.com/user-attachments/assets/472ba682-e1a7-4f29-8da4-07437aa95506" />
-
----
+To update later, upload the new zip the same way. Settings are kept.
