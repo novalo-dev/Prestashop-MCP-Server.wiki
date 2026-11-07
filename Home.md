@@ -21,4 +21,4 @@ O'So MCP Server connects your PrestaShop shop to AI assistants such as Claude, C
 - [[Troubleshooting]]
 - [[Updates and support]]
 
-The same guide in PDF: `docs/readme_en.pdf`, in the module and with every [release](https://github.com/novalo-dev/Prestashop-MCP-Server/releases/latest).
+The same guide in PDF: `readme_en.pdf`, with every [release](https://github.com/novalo-dev/Prestashop-MCP-Server/releases/latest).
