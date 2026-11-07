@@ -2,6 +2,11 @@ Any assistant that connects to a remote MCP server over HTTP with OAuth works wi
 
 Your shop's MCP address is on the module's configuration page: see [[Configuration]], step 2.
 
+> [!NOTE]
+> First: **Shop Parameters > MCP server > Access and security > Consent page > Yes > Save**. While it is off, the assistant gets a "page not found". Turn it off again once connected: the assistant keeps working.
+
+<img width="800" alt="Access and security" src="images/04-access.png" />
+
 ## Compatible assistants
 
 Each link opens the assistant's own documentation, on the page that explains where to paste the address.
@@ -24,14 +29,48 @@ Each link opens the assistant's own documentation, on the page that explains whe
 | n8n self-hosted | Automation | [MCP Client node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.mcpclient/) |
 | Make | Automation | [MCP Client](https://apps.make.com/c5ZhYquO55e90hoCJ0rzt) |
 
+## Sign in, type the code, allow
+
+### Step 1 - Sign in
+
+Check **Answers will be sent to** first: it must be your assistant (`claude.ai`, `chatgpt.com`...).
+
+E-mail ①, password ②, **I'm not a robot** ③, **Sign in** ④.
+
+<img width="800" alt="Sign in" src="images/08-signin.png" />
+
+5 failures from one address, or 10 on one account: blocked 15 minutes.
+
+### Step 2 - Type the code
+
+A 6-digit code is e-mailed to the account you signed in with.
+
+<img width="500" alt="The e-mail" src="images/10-mail-code.png" />
+
+Code ①, **Verify** ②. No e-mail: check the spam, then **Send a new code** ③ (after 30 s, then 45 s, 3 codes max).
+
+<img width="800" alt="The code" src="images/09-code.png" />
+
+### Step 3 - Allow
+
+Check the address ①, read the permissions ②, **Allow the connection** ③.
+
+<img width="800" alt="Consent" src="images/11-consent.png" />
+
+An e-mail confirms the connection, to you, the shop's address and the super administrators.
+
+<img width="500" alt="Connection e-mail" src="images/12-mail-new.png" />
+
+### Step 4 - Close the page again
+
+**Shop Parameters > MCP server > Access and security > Consent page > No > Save**.
+
 ## n8n self-hosted
 
-If you restricted the return addresses, add your n8n's host name to the list, or the connection is refused:
+Add your n8n's host name to the allowed return addresses, or the connection is refused:
 
-1. In **Shop Parameters > MCP server > Access and security**, type your n8n's host name (for example `n8n.your-domain.com`) in **Only allow these return addresses** and press **Enter**.
-2. Click **Save**.
-
-When the list is empty, every address is accepted and there is nothing to do.
+1. **Shop Parameters > MCP server > Access and security > Only allow these return addresses**: type your n8n's host name (for example `n8n.your-domain.com`) and press **Enter**.
+2. **Save**.
 
 <img width="800" alt="n8n-allowed-hosts" src="https://github.com/user-attachments/assets/246d1c9d-e100-4644-81c2-ac66649391b6" />
 
