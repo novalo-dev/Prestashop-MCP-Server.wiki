@@ -2,7 +2,7 @@
 
 ### Step 1 - Upload the module
 
-**Modules > Module Manager > Upload a module** ①, then drop `OSo-MCP-Server-1.x.x.zip` ②.
+**Modules > Module Manager > Upload a module** ①, then drop `OSo-MCP-Server-X.Y.Z.zip` ②.
 
 ### Step 2 - Open the settings
 
