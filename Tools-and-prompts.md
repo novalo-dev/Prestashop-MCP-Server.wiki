@@ -9,7 +9,7 @@
 
 ## Compact mode
 
-<img width="800" alt="1794667776363_image" src="https://github.com/user-attachments/assets/8096ce84-0f38-43a9-8101-2ced1d23a992" />
+<img width="800" alt="Tools and prompts > Settings > Compact list of tools." src="https://github.com/user-attachments/assets/8096ce84-0f38-43a9-8101-2ced1d23a992" />
 
 | Item | Path | What it does |
 |---|---|---|
