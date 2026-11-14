@@ -6,6 +6,7 @@
 - [[Configuration]]
 - [[Access and security]]
 - [[Tools and prompts]]
+- [[Files]]
 - [[Employee rights]]
 - [[Connect an assistant]]
 - [[Built‐in assistant]]
