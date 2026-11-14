@@ -15,6 +15,7 @@ O'So MCP Server connects your PrestaShop shop to AI assistants such as Claude, C
 - [[Configuration]] - enable the server, copy the address, run the diagnostic
 - [[Access and security]] - the consent page and who may connect
 - [[Tools and prompts]] - what assistants may do
+- [[Files]] - how files reach the shop and come back
 - [[Employee rights]] - an assistant gets the rights of the employee who connected it
 - [[Connect an assistant]] - sign in, type the code, allow
 - [[Built‐in assistant]] - a chat in your back office, with your own API key
