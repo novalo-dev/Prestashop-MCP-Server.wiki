@@ -1,5 +1,5 @@
 > [!NOTE]
-> First: **Shop Parameters > MCP server > Access and security > Consent page > Yes > Save**. While it is off, the assistant gets a "page not found".
+> First: **Shop Parameters > MCP server > Connected assistants > Settings > Consent page > Yes > Save**. While it is off, the assistant gets a "page not found".
 
 ### Step 1 - Add the address to your assistant
 
@@ -54,4 +54,4 @@ An e-mail confirms the connection:
 
 ### Step 5 - Close the page again
 
-**Shop Parameters > MCP server > Access and security > Consent page > No > Save**. The assistant keeps working.
+**Shop Parameters > MCP server > Connected assistants > Settings > Consent page > No > Save**. The assistant keeps working.

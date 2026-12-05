@@ -13,13 +13,15 @@ O'So MCP Server connects your PrestaShop shop to AI assistants such as Claude, C
 - [[Requirements]]
 - [[Installation]] - upload the module and open its settings
 - [[Configuration]] - enable the server, copy the address, run the diagnostic
-- [[Access and security]] - the consent page and who may connect
-- [[Tools and prompts]] - what assistants may do
+- [[Who may connect]] - the consent page and who may connect
+- [[Tools and prompts]] - what assistants may do, and the tools of other modules
 - [[Files]] - how files reach the shop and come back
+- [[Security log]] - what is recorded, and for how long
 - [[Employee rights]] - an assistant gets the rights of the employee who connected it
 - [[Connect an assistant]] - sign in, type the code, allow
 - [[Built‐in assistant]] - a chat in your back office, with your own API key
+- [[PrestaShop’s MCP server]] - the tools of this module offered there too
 - [[Troubleshooting]]
-- [[Updates and support]]
+- [[Updates and support]] - updates, and how to ask for help
 
 The same guide in PDF: `readme_en.pdf`, with every [release](https://github.com/novalo-dev/Prestashop-MCP-Server/releases/latest).
